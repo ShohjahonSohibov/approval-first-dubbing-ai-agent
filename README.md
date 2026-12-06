@@ -16,6 +16,8 @@ flowchart LR
 
 The public core contains only interfaces and state transitions. Providers, account credentials, cookies, voice IDs, brand playbooks, source media and destination channels stay local.
 
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the complete component boundary and state machine.
+
 ## Design rules
 
 - Every step is resumable and idempotent.
